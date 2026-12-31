@@ -1,6 +1,8 @@
 Wu Yang financials 
 Reporting  1,119 
--  4.2
+pixel 420 - light Gray
+pixel 1620 - steel Blue
+
  -  0.53
 
   Waiting for my blunt 
