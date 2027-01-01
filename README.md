@@ -7,4 +7,4 @@ pixel 1620 - steel Blue
 
   Waiting for my blunt 
 
-  For wu - yanG
+  For Wu - YanG
