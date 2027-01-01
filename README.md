@@ -1,5 +1,5 @@
 Wu Yang financials 
-Reporting  1,119 
+Reporting  1,119 + 1 + 1
 pixel 420 - light Gray
 pixel 1620 - steel Blue
 
